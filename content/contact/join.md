@@ -12,6 +12,10 @@ menu:
 [<img title="teamguardianhardatwork" src="https://guardianproject.info/wp-content/uploads/2010/03/teamguardianhardatwork.jpg" alt="" width="576" height="384" />  
 ](https://guardianproject.info/wp-content/uploads/2010/03/teamguardianhardatwork.jpg) _Don't let the visual anonymity fool you - Team Guardian is hard at work and proud of it!_
 
+## DECEMBER 2026
+
+__We are unfortunately not actively hiring right now, but are also happy to hear from truly interested, talented and passionate potential future team members!__
+
 ### Jobs
 
 **You** - We're looking for developers of all levels to join us - primarily mobile application developers with skills ranging from user interface design down to the core app work at the network and data level. For experienced developers we expect you to have at least one app released in public and prefer that you have experience with open-source and community-led projects. Experience with security software and standards is desired, but not required. The ability to assist in the localization of software to different regions / languages is a plus.

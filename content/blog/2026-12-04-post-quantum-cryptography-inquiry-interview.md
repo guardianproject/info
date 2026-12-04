@@ -22,7 +22,8 @@ images: ["/images/pqc-inquiry-interview.jpg"]
 
 *Our founder and director, Nathan Freitas, sat down with the Post-Quantum Cryptography Inquiry to talk about forward secrecy, onion routing, and making sure no one gets left behind when the "post-crypto moment" arrives.*
 
-{{< youtube 22hW7B2xqZU >}}
+[![Watch the interview: Believing the Unbelievable, Nathan Freitas on post-quantum cryptography](/images/pqc-interview-social-1200x675.png)](https://www.youtube.com/watch?v=22hW7B2xqZU)
+<small>*[Watch the full interview on YouTube](https://www.youtube.com/watch?v=22hW7B2xqZU)*</small>
 
 In June 2025, Nathan sat down in Boston, at the [Berkman Klein Center for Internet & Society at Harvard University](https://cyber.harvard.edu/), where he was a fellow about ten years ago, for an interview with the [Post-Quantum Cryptography Inquiry](https://www.youtube.com/watch?v=22hW7B2xqZU). The Inquiry is a video survey of the science of cryptography in the face of the quantum computing threat. Its makers are interviewing experts in cryptography, quantum physics, mathematics and cybersecurity. Nathan was there as what he called "a builder, a practitioner". Harvard has many brilliant people who write papers and books and hold conferences, but "people shipping apps to millions of people in the world" are more rare.
 

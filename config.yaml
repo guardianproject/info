@@ -2,7 +2,8 @@ baseURL: "/"
 title: "Guardian Project"
 
 DefaultContentLanguage: "en"
-Paginate: 20
+pagination:
+  pagerSize: 20
 pluralizeListTitles: false
 enableRobotsTXT: true
 
